@@ -4,8 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TURNAMEN MOBILE LEGEND SL S3 · Edisi Natal</title>
-<meta name="description" content="Website resmi Turnamen Mobile Legend SL S3 Edisi Natal. Jadwal, tim, klasemen, playoff, peraturan dan prize pool.">
-
+<meta name="description" content="Website resmi Turnamen Mobile Legend SL S3 Edisi Natal. Jadwal, klasemen, playoff, peraturan dan prize pool.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -26,10 +25,8 @@
 --sans:"Inter",system-ui,sans-serif;
 color-scheme:dark;
 }
-
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:100px}
-
 body{
 background:var(--bg);
 color:var(--fg);
@@ -40,31 +37,21 @@ radial-gradient(ellipse at 85% -10%,oklch(.4 .16 27 / .35),transparent 55%),
 radial-gradient(ellipse at 0% 100%,oklch(.38 .12 150 / .4),transparent 55%);
 background-attachment:fixed;
 }
-
 a{color:inherit;text-decoration:none}
 ul,ol{list-style:none}
-
 .hex{
 clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%);
 }
-
 .clip-cut{
 clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));
 }
-
 .glow{text-shadow:0 0 30px oklch(.62 .22 27 / .6)}
 .gold{color:var(--gold)}
 .muted{color:var(--muted)}
-
 #snow{
-position:fixed;
-inset:0;
-width:100%;
-height:100%;
-pointer-events:none;
-z-index:50;
+position:fixed;inset:0;width:100%;height:100%;
+pointer-events:none;z-index:50;
 }
-
 .lights{
 height:14px;
 background:
@@ -72,693 +59,273 @@ radial-gradient(circle at 10px 7px,var(--red) 0 4px,transparent 5px) 0 0/40px 14
 radial-gradient(circle at 30px 7px,oklch(.8 .2 145) 0 4px,transparent 5px) 0 0/40px 14px;
 animation:tw 2s steps(2) infinite;
 }
-
 @keyframes tw{50%{opacity:.55}}
-
 header{
-position:sticky;
-top:0;
-z-index:20;
+position:sticky;top:0;z-index:20;
 border-bottom:1px solid var(--border);
 background:oklch(.14 .04 160 / .92);
 backdrop-filter:blur(12px);
 }
-
 .hwrap{
-max-width:1152px;
-margin:auto;
-display:flex;
-flex-direction:column;
-gap:12px;
+max-width:1152px;margin:auto;
+display:flex;flex-direction:column;gap:12px;
 padding:12px 32px 16px;
 }
-
 .brand{display:flex;align-items:center;gap:12px}
-
 .logo{
-display:grid;
-place-items:center;
-width:40px;
-height:40px;
-background:var(--primary);
-font-family:var(--disp);
-font-size:18px;
-font-weight:800;
-color:var(--primary-fg);
+display:grid;place-items:center;width:40px;height:40px;
+background:var(--primary);font-family:var(--disp);
+font-size:18px;font-weight:800;color:var(--primary-fg);
 }
-
 .bname2{
-font-family:var(--disp);
-font-size:13px;
-font-weight:700;
-letter-spacing:.05em;
-line-height:1.25;
+font-family:var(--disp);font-size:13px;
+font-weight:700;letter-spacing:.05em;line-height:1.25;
 }
-
 .bname2 small{
-display:block;
-font-size:10px;
-letter-spacing:.3em;
-color:var(--gold);
+display:block;font-size:10px;letter-spacing:.3em;color:var(--gold);
 }
-
-nav{
-display:flex;
-gap:4px;
-overflow-x:auto;
-margin:0 -4px;
-scrollbar-width:thin;
-}
-
+nav{display:flex;gap:4px;overflow-x:auto;margin:0 -4px}
 nav a{
-white-space:nowrap;
-padding:8px 12px;
-font-family:var(--disp);
-font-size:12px;
-font-weight:600;
-text-transform:uppercase;
-letter-spacing:.1em;
-color:var(--muted);
+white-space:nowrap;padding:8px 12px;
+font-family:var(--disp);font-size:12px;font-weight:600;
+text-transform:uppercase;letter-spacing:.1em;color:var(--muted);
 }
-
 nav a:hover{color:var(--fg)}
 nav a.on{background:var(--primary);color:var(--primary-fg)}
-
-main{
-max-width:1152px;
-margin:auto;
-padding:48px 32px;
-}
-
+main{max-width:1152px;margin:auto;padding:48px 32px}
 footer{
-border-top:1px solid var(--border);
-padding:32px;
-text-align:center;
-font-family:var(--disp);
-font-size:12px;
-letter-spacing:.3em;
-color:var(--muted);
+border-top:1px solid var(--border);padding:32px;
+text-align:center;font-family:var(--disp);
+font-size:12px;letter-spacing:.3em;color:var(--muted);
 }
-
 .panel{
 border:1px solid var(--border);
 background:oklch(.19 .05 160 / .85);
 }
-
 .panelhead{
-border-bottom:1px solid var(--border);
-padding:12px 20px;
-font-family:var(--disp);
-font-size:13px;
-font-weight:700;
-letter-spacing:.3em;
+border-bottom:1px solid var(--border);padding:12px 20px;
+font-family:var(--disp);font-size:13px;
+font-weight:700;letter-spacing:.3em;
 }
-
-.list li{
-border-bottom:1px solid var(--border);
-padding:12px 20px;
-}
-
+.list li{border-bottom:1px solid var(--border);padding:12px 20px}
 .list li:last-child{border-bottom:0}
-
-.list.cols{
-display:grid;
-grid-template-columns:1fr 1fr;
-}
-
+.list.cols{display:grid;grid-template-columns:1fr 1fr}
 .list.cols li:nth-child(odd){border-right:1px solid var(--border)}
 .list.cols li:nth-last-child(-n+2){border-bottom:0}
-
-.badge{
-display:flex;
-align-items:center;
-gap:12px;
-min-width:0;
-}
-
+.badge{display:flex;align-items:center;gap:12px;min-width:0}
 .badge .hex{
-display:grid;
-place-items:center;
-width:40px;
-height:40px;
-flex:none;
-background:var(--secondary);
-font-family:var(--disp);
-font-size:13px;
-font-weight:700;
-color:var(--gold);
+display:grid;place-items:center;width:40px;height:40px;
+flex:none;background:var(--secondary);
+font-family:var(--disp);font-size:13px;
+font-weight:700;color:var(--gold);
 }
-
 .bname{
-font-weight:600;
-color:var(--muted);
-overflow:hidden;
-text-overflow:ellipsis;
-white-space:nowrap;
+font-weight:600;color:var(--muted);
+overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
 }
-
 .tag{
-display:inline-block;
-border:1px solid var(--border);
-padding:2px 8px;
-font-family:var(--disp);
-font-size:11px;
-font-weight:600;
-letter-spacing:.1em;
-color:var(--muted);
+display:inline-block;border:1px solid var(--border);
+padding:2px 8px;font-family:var(--disp);
+font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--muted);
 }
-
-.tag.gold{
-border-color:oklch(.86 .13 85 / .5);
-color:var(--gold);
-}
-
+.tag.gold{border-color:oklch(.86 .13 85 / .5);color:var(--gold)}
 .kicker{
-font-family:var(--disp);
-font-size:12px;
-font-weight:600;
-letter-spacing:.35em;
-color:var(--gold);
+font-family:var(--disp);font-size:12px;
+font-weight:600;letter-spacing:.35em;color:var(--gold);
 }
-
 .pagehead{margin-bottom:40px}
-
 .pagehead h1{
-font-family:var(--disp);
-font-size:56px;
-font-weight:700;
-text-transform:uppercase;
-line-height:1;
-letter-spacing:-.02em;
-margin-top:8px;
+font-family:var(--disp);font-size:56px;font-weight:700;
+text-transform:uppercase;line-height:1;letter-spacing:-.02em;margin-top:8px;
 }
-
-.sub{
-max-width:672px;
-color:var(--muted);
-margin-top:16px;
-}
-
+.sub{max-width:672px;color:var(--muted);margin-top:16px}
 .hero{
-position:relative;
-overflow:hidden;
+position:relative;overflow:hidden;
 border:1px solid var(--border);
 background:oklch(.19 .05 160 / .6);
 padding:96px 48px;
 }
-
 .blob{
-position:absolute;
-right:-96px;
-top:-96px;
-width:384px;
-height:384px;
-border-radius:50%;
-background:oklch(.55 .22 27 / .25);
-filter:blur(64px);
+position:absolute;right:-96px;top:-96px;
+width:384px;height:384px;border-radius:50%;
+background:oklch(.55 .22 27 / .25);filter:blur(64px);
 }
-
-.tree{
-position:absolute;
-right:48px;
-bottom:24px;
-font-size:140px;
-line-height:1;
-opacity:.9;
-}
-
+.tree{position:absolute;right:48px;bottom:24px;font-size:140px;line-height:1;opacity:.9}
 .heroin{position:relative;max-width:768px}
-
 .hero h2{
-font-family:var(--disp);
-font-size:72px;
-font-weight:800;
-text-transform:uppercase;
-line-height:.95;
-letter-spacing:-.02em;
-margin-top:24px;
+font-family:var(--disp);font-size:72px;font-weight:800;
+text-transform:uppercase;line-height:.95;letter-spacing:-.02em;margin-top:24px;
 }
-
-.lead{
-max-width:576px;
-font-size:18px;
-color:var(--muted);
-margin-top:24px;
-}
-
+.lead{max-width:576px;font-size:18px;color:var(--muted);margin-top:24px}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 .mt8{margin-top:32px;gap:12px}
-
 .btn{
-display:inline-block;
-padding:12px 24px;
-font-family:var(--disp);
-font-size:13px;
-font-weight:700;
-text-transform:uppercase;
-letter-spacing:.1em;
+display:inline-block;padding:12px 24px;
+font-family:var(--disp);font-size:13px;font-weight:700;
+text-transform:uppercase;letter-spacing:.1em;
 }
-
 .btn.primary{background:var(--primary);color:var(--primary-fg)}
 .btn.ghost{border:1px solid var(--border)}
 .btn.ghost:hover{background:var(--secondary)}
 
+/* ===== GAMBAR BANNER ===== */
 .hero.latar{
 background:
 linear-gradient(90deg,oklch(.14 .04 160 / .92) 30%,oklch(.14 .04 160 / .35)),
 var(--gambar) center/cover no-repeat;
 }
-
 .hero.latar .blob,.hero.latar .tree{display:none}
 .hero.penuh{padding:0}
 .hero.penuh>:not(.heroimg){display:none}
 .heroimg{display:block;width:100%;height:auto}
 
-/* SPONSOR */
-
+/* ===== SPONSOR BERJALAN ===== */
 .sponsor{
-display:flex;
-align-items:stretch;
-margin-top:20px;
+display:flex;align-items:stretch;margin-top:20px;
 border:1px solid var(--border);
 background:oklch(.19 .05 160 / .85);
 }
-
 .sponsor[hidden]{display:none}
-
 .splabel{
-display:flex;
-align-items:center;
-flex:none;
-padding:0 20px;
+display:flex;align-items:center;flex:none;padding:0 20px;
 border-right:1px solid var(--border);
-font-family:var(--disp);
-font-size:12px;
-font-weight:700;
-letter-spacing:.3em;
-color:var(--gold);
+font-family:var(--disp);font-size:12px;font-weight:700;
+letter-spacing:.3em;color:var(--gold);
 }
-
 .marquee{
-flex:1;
-min-width:0;
-overflow:hidden;
-padding:14px 0;
+flex:1;min-width:0;overflow:hidden;padding:14px 0;
 -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
 mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
 }
-
-.track{
-display:flex;
-width:max-content;
-animation:jalan 30s linear infinite;
-}
-
+.track{display:flex;width:max-content;animation:jalan 30s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .spgroup{display:flex;flex:none}
-
 .spitem{
-display:flex;
-align-items:center;
-gap:12px;
-flex:none;
-margin-right:16px;
-padding:10px 20px;
-border:1px solid var(--border);
-background:var(--secondary);
+display:flex;align-items:center;gap:12px;flex:none;
+margin-right:16px;padding:10px 20px;
+border:1px solid var(--border);background:var(--secondary);
 }
-
 .splogo{
-display:grid;
-place-items:center;
-width:96px;
-height:48px;
-flex:none;
-background:#fff;
-color:#14241c;
-overflow:hidden;
-font-family:var(--disp);
-font-size:18px;
-font-weight:800;
+display:grid;place-items:center;width:96px;height:48px;flex:none;
+background:#fff;color:#14241c;overflow:hidden;
+font-family:var(--disp);font-size:18px;font-weight:800;
 }
-
-.splogo img{
-width:100%;
-height:100%;
-object-fit:contain;
-padding:4px;
-}
-
+.splogo img{width:100%;height:100%;object-fit:contain;padding:4px}
 .spname{
-font-family:var(--disp);
-font-size:14px;
-font-weight:700;
-text-transform:uppercase;
-letter-spacing:.1em;
-white-space:nowrap;
+font-family:var(--disp);font-size:14px;font-weight:700;
+text-transform:uppercase;letter-spacing:.1em;white-space:nowrap;
 }
-
-@keyframes jalan{
-from{transform:translateX(-50%)}
-to{transform:translateX(0)}
-}
-
-/* STATISTIK */
+/* bergerak dari KIRI ke KANAN */
+@keyframes jalan{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 
 .stats{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-border:1px solid var(--border);
-margin-top:20px;
+display:grid;grid-template-columns:repeat(4,1fr);
+border:1px solid var(--border);margin-top:20px;
 }
-
-.stat{
-padding:24px;
-border-right:1px solid var(--border);
-}
-
+.stat{padding:24px;border-right:1px solid var(--border)}
 .stat:last-child{border-right:0}
-
 .statnum{
-font-family:var(--disp);
-font-size:36px;
-font-weight:700;
-color:var(--gold);
+font-family:var(--disp);font-size:36px;
+font-weight:700;color:var(--gold);
 }
-
 .lbl{
-margin-top:4px;
-font-family:var(--disp);
-font-size:12px;
-text-transform:uppercase;
-letter-spacing:.25em;
-color:var(--muted);
+margin-top:4px;font-family:var(--disp);
+font-size:12px;text-transform:uppercase;
+letter-spacing:.25em;color:var(--muted);
 }
-
 .sechead{
-display:flex;
-align-items:flex-end;
-justify-content:space-between;
-gap:16px;
-margin:48px 0 24px;
+display:flex;align-items:flex-end;justify-content:space-between;
+gap:16px;margin:48px 0 24px;
 }
-
 .sechead h3{
-font-family:var(--disp);
-font-size:24px;
-font-weight:700;
-text-transform:uppercase;
+font-family:var(--disp);font-size:24px;
+font-weight:700;text-transform:uppercase;
 }
-
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .mt5{margin-top:20px}
 .stack>*+*{margin-top:32px}
 .stack.big>*+*{margin-top:48px}
-
-.dayhead{
-display:flex;
-align-items:center;
-gap:12px;
-margin-bottom:12px;
-}
-
+.dayhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .dayhead h3{
-font-family:var(--disp);
-font-size:18px;
-font-weight:700;
-text-transform:uppercase;
-letter-spacing:.1em;
+font-family:var(--disp);font-size:18px;
+font-weight:700;text-transform:uppercase;letter-spacing:.1em;
 }
-
 .pad{padding:16px}
 .p6{padding:24px}
 .p8{padding:32px}
-
 .meta{
-display:flex;
-justify-content:space-between;
-font-family:var(--disp);
-font-size:11px;
-letter-spacing:.1em;
-color:var(--muted);
-margin-bottom:12px;
+display:flex;justify-content:space-between;
+font-family:var(--disp);font-size:11px;
+letter-spacing:.1em;color:var(--muted);margin-bottom:12px;
 }
-
 .vs{
-display:grid;
-grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
-align-items:center;
-gap:12px;
+display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+align-items:center;gap:12px;
 }
-
-.vtxt{
-font-family:var(--disp);
-font-size:14px;
-font-weight:700;
-color:var(--red);
-}
-
+.vtxt{font-family:var(--disp);font-size:14px;font-weight:700;color:var(--red)}
 table{width:100%;border-collapse:collapse;font-size:14px}
-
 th{
-font-family:var(--disp);
-font-size:11px;
-letter-spacing:.1em;
-color:var(--muted);
-text-align:left;
-padding:8px 12px;
+font-family:var(--disp);font-size:11px;letter-spacing:.1em;
+color:var(--muted);text-align:left;padding:8px 12px;
 border-bottom:1px solid var(--border);
 }
-
-td{
-padding:8px 12px;
-border-bottom:1px solid var(--border);
-}
-
+td{padding:8px 12px;border-bottom:1px solid var(--border)}
 tbody tr:last-child td{border-bottom:0}
 tr.q{background:oklch(.55 .22 27 / .08)}
 .rank{font-family:var(--disp);font-weight:700}
 .cellnum{font-variant-numeric:tabular-nums}
 .scroll{overflow-x:auto}
-
 .brk{
-font-family:var(--disp);
-font-size:18px;
-font-weight:700;
-text-transform:uppercase;
-letter-spacing:.1em;
-margin-bottom:16px;
+font-family:var(--disp);font-size:18px;font-weight:700;
+text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px;
 }
-
-.bracket{
-display:flex;
-gap:20px;
-overflow-x:auto;
-padding-bottom:12px;
-}
-
-.col{
-display:flex;
-flex-direction:column;
-justify-content:space-around;
-gap:16px;
-}
-
+.bracket{display:flex;gap:20px;overflow-x:auto;padding-bottom:12px}
+.col{display:flex;flex-direction:column;justify-content:space-around;gap:16px}
 .minw{min-width:240px}
-
 .pfhead{
-display:flex;
-justify-content:space-between;
+display:flex;justify-content:space-between;
 border-bottom:1px solid var(--border);
-padding:8px 12px;
-font-family:var(--disp);
-font-size:11px;
-letter-spacing:.1em;
+padding:8px 12px;font-family:var(--disp);
+font-size:11px;letter-spacing:.1em;
 }
-
 .pf{
-display:flex;
-justify-content:space-between;
-border-bottom:1px solid var(--border);
-padding:10px 12px;
-font-size:14px;
+display:flex;justify-content:space-between;
+border-bottom:1px solid var(--border);padding:10px 12px;font-size:14px;
 }
-
 .pf:last-child{border-bottom:0}
 .dash{font-family:var(--disp)}
 .gf{max-width:448px;margin:0 auto;text-align:center}
 .gf .panel{margin-top:16px;text-align:left}
-
 .rules li{
-display:grid;
-grid-template-columns:48px minmax(0,1fr);
-gap:12px;
-padding:16px 20px;
-border-bottom:1px solid var(--border);
+display:grid;grid-template-columns:48px minmax(0,1fr);
+gap:12px;padding:16px 20px;border-bottom:1px solid var(--border);
 }
-
 .rules li:last-child{border-bottom:0}
 .rn{font-family:var(--disp);font-size:18px;font-weight:700;color:var(--red)}
 .center{text-align:center}
-
-.between{
-display:flex;
-align-items:center;
-justify-content:space-between;
-}
-
+.between{display:flex;align-items:center;justify-content:space-between}
 .hex.big{
-width:56px;
-height:56px;
-display:grid;
-place-items:center;
-background:var(--secondary);
-font-family:var(--disp);
-font-size:24px;
-font-weight:800;
-color:var(--gold);
-margin:0 auto;
+width:56px;height:56px;display:grid;place-items:center;
+background:var(--secondary);font-family:var(--disp);
+font-size:24px;font-weight:800;color:var(--gold);margin:0 auto;
 }
-
 .up{
-font-family:var(--disp);
-font-size:20px;
-font-weight:700;
-text-transform:uppercase;
-letter-spacing:.1em;
+font-family:var(--disp);font-size:20px;
+font-weight:700;text-transform:uppercase;letter-spacing:.1em;
 }
-
 .amt{
-margin-top:8px;
-font-family:var(--disp);
-font-size:30px;
-font-weight:700;
-color:var(--gold);
+margin-top:8px;font-family:var(--disp);
+font-size:30px;font-weight:700;color:var(--gold);
 }
-
-.amt2{
-font-family:var(--disp);
-font-size:24px;
-font-weight:700;
-color:var(--gold);
-}
-
-.panel.top{
-border-color:oklch(.86 .13 85 / .6);
-transform:translateY(-12px);
-}
-
+.amt2{font-family:var(--disp);font-size:24px;font-weight:700;color:var(--gold)}
+.panel.top{border-color:oklch(.86 .13 85 / .6);transform:translateY(-12px)}
 .page{display:none}
 .page.on{display:block}
 .note{padding:16px;color:var(--muted);font-size:13px;line-height:1.7}
-
-/* =================================================
-   HALAMAN TEAM
-================================================= */
-
-.team-grid{
-display:grid;
-grid-template-columns:repeat(4,minmax(0,1fr));
-gap:20px;
-}
-
-.team-card{
-position:relative;
-overflow:hidden;
-padding:26px 16px;
-text-align:center;
-border:1px solid var(--border);
-background:linear-gradient(145deg,oklch(.23 .07 155),oklch(.15 .04 160));
-transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
-}
-
-.team-card::before{
-content:"";
-position:absolute;
-top:0;
-left:15%;
-width:70%;
-height:2px;
-background:linear-gradient(90deg,transparent,var(--gold),transparent);
-}
-
-.team-card:hover{
-transform:translateY(-7px);
-border-color:var(--gold);
-box-shadow:0 12px 35px oklch(.75 .14 85 / .16);
-}
-
-.team-number{
-position:absolute;
-top:12px;
-right:12px;
-font-family:var(--disp);
-font-size:11px;
-letter-spacing:.1em;
-color:var(--muted);
-}
-
-.team-logo{
-width:112px;
-height:112px;
-margin:12px auto 18px;
-display:grid;
-place-items:center;
-overflow:hidden;
-border:2px solid var(--gold);
-border-radius:50%;
-background:var(--secondary);
-box-shadow:0 0 25px oklch(.75 .14 85 / .15);
-}
-
-.team-logo img{
-width:100%;
-height:100%;
-object-fit:contain;
-padding:8px;
-}
-
-.team-fallback{
-width:100%;
-height:100%;
-display:grid;
-place-items:center;
-font-family:var(--disp);
-font-size:34px;
-font-weight:800;
-color:var(--gold);
-}
-
-.team-name{
-font-family:var(--disp);
-font-size:22px;
-font-weight:800;
-letter-spacing:.1em;
-color:var(--gold);
-}
-
-.team-status{
-display:inline-block;
-margin-top:12px;
-padding:5px 12px;
-border:1px solid var(--border);
-font-family:var(--disp);
-font-size:10px;
-letter-spacing:.15em;
-color:var(--muted);
-}
-
-/* RESPONSIVE */
-
 @media(max-width:900px){
 .grid2,.grid3,.stats{grid-template-columns:1fr}
-
-.stat{
-border-right:0;
-border-bottom:1px solid var(--border);
-}
-
+.stat{border-right:0;border-bottom:1px solid var(--border)}
 .stat:last-child{border-bottom:0}
 .hero{padding:64px 24px}
 .hero h2{font-size:44px}
@@ -767,48 +334,41 @@ border-bottom:1px solid var(--border);
 .panel.top{transform:none}
 .hwrap{padding:12px 20px 16px}
 main{padding:32px 20px}
-
 .list.cols{grid-template-columns:1fr}
 .list.cols li:nth-child(odd){border-right:0}
 .list.cols li:nth-last-child(2){border-bottom:1px solid var(--border)}
-
 .sponsor{flex-direction:column}
-.splabel{
-justify-content:center;
-padding:10px;
-border-right:0;
-border-bottom:1px solid var(--border);
-}
-
+.splabel{justify-content:center;padding:10px;border-right:0;border-bottom:1px solid var(--border)}
 .marquee{flex:none;width:100%}
-.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
-@media(max-width:480px){
-.team-grid{gap:12px}
-.team-card{padding:20px 10px}
-.team-logo{width:86px;height:86px}
-.team-name{font-size:18px}
-.team-fallback{font-size:28px}
-}
+/* ===== HALAMAN TEAM ===== */
+.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.team-card{position:relative;overflow:hidden;padding:26px 16px;text-align:center;border:1px solid var(--border);background:linear-gradient(145deg,oklch(.23 .07 155),oklch(.15 .04 160));transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.team-card::before{content:"";position:absolute;top:0;left:15%;width:70%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.team-card:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 12px 35px oklch(.75 .14 85 / .16)}
+.team-number{position:absolute;top:12px;right:12px;font-family:var(--disp);font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.team-logo{width:112px;height:112px;margin:12px auto 18px;display:grid;place-items:center;overflow:hidden;border:2px solid var(--gold);border-radius:50%;background:var(--secondary);box-shadow:0 0 25px oklch(.75 .14 85 / .15)}
+.team-logo img{width:100%;height:100%;object-fit:contain;padding:8px}
+.team-fallback{width:100%;height:100%;display:grid;place-items:center;font-family:var(--disp);font-size:34px;font-weight:800;color:var(--gold)}
+.team-name{font-family:var(--disp);font-size:22px;font-weight:800;letter-spacing:.1em;color:var(--gold)}
+.team-status{display:inline-block;margin-top:12px;padding:5px 12px;border:1px solid var(--border);font-family:var(--disp);font-size:10px;letter-spacing:.15em;color:var(--muted)}
+@media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.team-grid{gap:12px}.team-card{padding:20px 10px}.team-logo{width:86px;height:86px}.team-name{font-size:18px}.team-fallback{font-size:28px}}
 
 @media(prefers-reduced-motion:reduce){
 .lights{animation:none}
 html{scroll-behavior:auto}
 .track{animation:none;width:auto}
 .marquee{overflow-x:auto}
-.team-card{transition:none}
 }
 </style>
 </head>
 
 <body>
-
 <canvas id="snow" aria-hidden="true"></canvas>
 
 <header>
 <div class="lights"></div>
-
 <div class="hwrap">
 <a class="brand" href="#beranda">
 <span class="logo hex">SL</span>
@@ -817,7 +377,6 @@ TURNAMEN MOBILE LEGEND SL S3
 <small>🎄 EDISI NATAL · SEASON 3</small>
 </span>
 </a>
-
 <nav>
 <a href="#beranda">Beranda</a>
 <a href="#team">TEAM</a>
@@ -838,7 +397,6 @@ TURNAMEN MOBILE LEGEND SL S3
 <section class="hero clip-cut" id="hero">
 <div class="blob"></div>
 <div class="tree" aria-hidden="true">🎄</div>
-
 <div class="heroin">
 <div class="row">
 <span class="tag gold">🎅 EDISI NATAL</span>
@@ -872,7 +430,7 @@ TURNAMEN MOBILE LEGEND SL S3
 <section>
 <div class="sechead">
 <h3>Peserta Turnamen</h3>
-<a class="tag gold" href="#team">LIHAT SEMUA TEAM →</a>
+<span class="muted">8 Slot Tim</span>
 </div>
 
 <div class="panel">
@@ -880,33 +438,24 @@ TURNAMEN MOBILE LEGEND SL S3
 <ul class="list cols" id="teams"></ul>
 </div>
 </section>
-
 </div>
 
 <!-- TEAM -->
 <div class="page" data-page="team">
-
 <div class="pagehead">
 <p class="kicker">OFFICIAL PARTICIPANTS</p>
 <h1>TEAM <span class="gold">ROSTER</span></h1>
-<p class="sub">
-8 tim resmi yang bertanding dalam TURNAMEN MOBILE LEGEND SL S3.
-Siapkan strategi terbaik dan buktikan siapa yang menjadi juara!
-</p>
+<p class="sub">8 tim resmi yang bertanding dalam TURNAMEN MOBILE LEGEND SL S3. Siapkan strategi terbaik dan buktikan siapa yang menjadi juara!</p>
 </div>
-
 <div class="sechead">
 <h3>Daftar Peserta</h3>
 <span class="tag gold">8 TEAMS</span>
 </div>
-
 <div class="team-grid" id="team-grid"></div>
-
 </div>
 
 <!-- JADWAL -->
 <div class="page" data-page="jadwal">
-
 <div class="pagehead">
 <p class="kicker">FASE LIGA</p>
 <h1>Jadwal</h1>
@@ -916,12 +465,10 @@ Siapkan strategi terbaik dan buktikan siapa yang menjadi juara!
 </div>
 
 <div class="stack" id="schedule-days"></div>
-
 </div>
 
 <!-- KLASEMEN -->
 <div class="page" data-page="klasemen">
-
 <div class="pagehead">
 <p class="kicker">FASE LIGA</p>
 <h1>Klasemen</h1>
@@ -932,7 +479,6 @@ Menang 3 poin. Kalah 0 poin. Empat tim teratas lolos ke playoff.
 
 <div class="panel scroll">
 <div class="panelhead gold">KLASEMEN LIGA</div>
-
 <table>
 <thead>
 <tr>
@@ -946,12 +492,10 @@ Menang 3 poin. Kalah 0 poin. Empat tim teratas lolos ke playoff.
 <p class="note">
 Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Data awal seluruh tim adalah 0 dan akan diperbarui setelah pertandingan. Baris yang disorot adalah zona lolos playoff (peringkat 1–4).
 </p>
-
 </div>
 
 <!-- PLAYOFF -->
 <div class="page" data-page="playoff">
-
 <div class="pagehead">
 <p class="kicker">DOUBLE ELIMINATION</p>
 <h1>Playoff</h1>
@@ -964,7 +508,6 @@ Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Dat
 
 <section>
 <h3 class="brk">Upper Bracket</h3>
-
 <div class="bracket">
 
 <div class="col">
@@ -988,13 +531,11 @@ Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Dat
 <div class="pf"><span>Pemenang U2</span><span class="dash">—</span></div>
 </div>
 </div>
-
 </div>
 </section>
 
 <section>
 <h3 class="brk">Lower Bracket</h3>
-
 <div class="bracket">
 
 <div class="col">
@@ -1012,13 +553,11 @@ Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Dat
 <div class="pf"><span>Kalah UF</span><span class="dash">—</span></div>
 </div>
 </div>
-
 </div>
 </section>
 
 <section class="gf">
 <span class="tag gold">GRAND FINAL · BO7</span>
-
 <div class="panel minw">
 <div class="pfhead"><span>GF · BO7</span><span class="gold">GLOBAL BAN</span></div>
 <div class="pf"><span>Pemenang UF</span><span class="dash">—</span></div>
@@ -1031,7 +570,6 @@ Keterangan: M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin. Dat
 
 <!-- PERATURAN -->
 <div class="page" data-page="peraturan">
-
 <div class="pagehead">
 <p class="kicker">PERATURAN RESMI</p>
 <h1>Rules Turnamen</h1>
@@ -1057,15 +595,17 @@ Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE L
 <li><span class="rn">13</span><span class="muted">Dilarang bermain menggunakan nickname yang berbeda dari data pendaftaran sebelum konfirmasi kepada wasit atau panitia.</span></li>
 <li><span class="rn">14</span><span class="muted">Jika jaringan tidak stabil sebelum menit 5, pertandingan dapat diulang dengan persetujuan lawan dan wasit, menggunakan draft hero yang sama persis.</span></li>
 <li><span class="rn">15</span><span class="muted">Untuk meminta pertandingan ulang, ajukan pause terlebih dahulu lalu sampaikan permintaan kepada wasit.</span></li>
+<li><span class="rn">16</span><span class="muted">Fase liga (klasemen) menggunakan NORMAL BAN.</span></li>
+<li><span class="rn">17</span><span class="muted">Upper Bracket babak pertama (U1 dan U2) menggunakan NORMAL BAN.</span></li>
+<li><span class="rn">18</span><span class="muted">Upper Final, Lower Bracket dan Grand Final menggunakan GLOBAL BAN.</span></li>
+<li><span class="rn">19</span><span class="muted">GLOBAL BAN: hero yang sudah dipakai oleh tim sendiri maupun lawan tidak boleh digunakan kembali pada game berikutnya dalam seri yang sama.</span></li>
 <li><span class="rn">20</span><span class="muted">Keputusan wasit dan panitia mutlak.</span></li>
 </ol>
 </div>
-
 </div>
 
 <!-- PRIZE POOL -->
 <div class="page" data-page="prizepool">
-
 <div class="pagehead">
 <p class="kicker">HADIAH RESMI</p>
 <h1>Prize Pool</h1>
@@ -1073,7 +613,6 @@ Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE L
 </div>
 
 <div class="grid3">
-
 <div class="panel center p8 top">
 <div class="hex big">1</div>
 <h3 class="up">Juara 1</h3>
@@ -1091,7 +630,6 @@ Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE L
 <h3 class="up">Juara 3</h3>
 <div class="amt">TBA</div>
 </div>
-
 </div>
 
 <div class="grid2 mt5">
@@ -1099,13 +637,11 @@ Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE L
 <span class="up">MVP Turnamen</span>
 <span class="amt2">TBA</span>
 </div>
-
 <div class="panel between p6">
 <span class="up">Savage Terbanyak</span>
 <span class="amt2">TBA</span>
 </div>
 </div>
-
 </div>
 
 </main>
@@ -1115,20 +651,20 @@ Seluruh tim dan pemain wajib memahami serta mematuhi peraturan TURNAMEN MOBILE L
 </footer>
 
 <script>
-
 // ==========================================================
 // GAMBAR BANNER — EDIT DI SINI
+// GAMBAR : nama file atau URL gambar
+// MODE   : 'latar' = gambar di belakang tulisan
+//          'penuh' = hanya gambar (tulisan dan tombol hilang)
+// Kalau gambar tidak ditemukan, banner lama tetap tampil.
 // ==========================================================
-
 const GAMBAR='https://i.ibb.co/jkJ1Cf4Y/skin.jpg';
 const MODE='latar';
 
 (function(){
 if(!GAMBAR)return;
-
 const hero=document.getElementById('hero');
 const img=new Image();
-
 img.onload=()=>{
 if(MODE==='penuh'){
 img.className='heroimg';
@@ -1137,50 +673,42 @@ hero.appendChild(img);
 }else{
 hero.style.setProperty('--gambar','url("'+img.src+'")');
 }
-
 hero.classList.add(MODE==='penuh'?'penuh':'latar');
 };
-
 img.src=GAMBAR;
 })();
 
 
 // ==========================================================
-// DAFTAR SPONSOR
+// DAFTAR SPONSOR — EDIT DI SINI
+// nama : nama sponsor
+// logo : nama file gambar atau URL, contoh "sponsor1.png"
+//        (kalau kosong, tampil inisial)
+// link : website / Instagram sponsor (boleh kosong)
+// Tambah sponsor = salin satu baris, jangan lupa tanda koma.
 // ==========================================================
-
 const sponsors=[
 {nama:'Sponsor 1',logo:'',link:''},
 {nama:'Sponsor 2',logo:'',link:''},
 {nama:'Sponsor 3',logo:'',link:''}
 ];
 
-const KECEPATAN=60;
+const KECEPATAN=60; // piksel per detik, makin besar makin cepat
 
 (function(){
 const box=document.getElementById('sponsor');
 const track=document.getElementById('sponsor-track');
-
-if(!sponsors.length){
-box.hidden=true;
-return;
-}
+if(!sponsors.length){box.hidden=true;return;}
 
 const diam=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function buatItem(s){
 const el=document.createElement(s.link?'a':'div');
 el.className='spitem';
-
-if(s.link){
-el.href=s.link;
-el.target='_blank';
-el.rel='noopener sponsored';
-}
+if(s.link){el.href=s.link;el.target='_blank';el.rel='noopener sponsored';}
 
 const logo=document.createElement('span');
 logo.className='splogo';
-
 const inisial=s.nama.split(/\s+/).map(k=>k[0]).join('').slice(0,3).toUpperCase();
 
 if(s.logo){
@@ -1201,45 +729,36 @@ el.append(logo,nama);
 return el;
 }
 
+// Diulang supaya barisan tetap penuh walau sponsornya sedikit
 const ulang=diam?1:Math.ceil(9/sponsors.length);
 
 function buatGrup(){
 const g=document.createElement('div');
 g.className='spgroup';
-
-for(let i=0;i<ulang;i++){
-sponsors.forEach(s=>g.appendChild(buatItem(s)));
-}
-
+for(let i=0;i<ulang;i++)sponsors.forEach(s=>g.appendChild(buatItem(s)));
 return g;
 }
 
 const grup=buatGrup();
 track.appendChild(grup);
-
 if(diam)return;
 
+// Salinan kedua agar putarannya mulus tanpa putus
 const salinan=buatGrup();
 salinan.setAttribute('aria-hidden','true');
 salinan.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
 track.appendChild(salinan);
 
 function aturKecepatan(){
-if(grup.offsetWidth){
-track.style.animationDuration=(grup.offsetWidth/KECEPATAN)+'s';
+if(grup.offsetWidth)track.style.animationDuration=(grup.offsetWidth/KECEPATAN)+'s';
 }
-}
-
 addEventListener('load',aturKecepatan);
 addEventListener('hashchange',()=>requestAnimationFrame(aturKecepatan));
 requestAnimationFrame(aturKecepatan);
 })();
 
 
-// ==========================================================
 // NAVIGASI HALAMAN
-// ==========================================================
-
 const pages=[...document.querySelectorAll('.page')];
 const links=[...document.querySelectorAll('nav a')];
 
@@ -1247,13 +766,8 @@ function show(){
 const id=(location.hash||'#beranda').slice(1);
 const ok=pages.some(p=>p.dataset.page===id)?id:'beranda';
 
-pages.forEach(p=>{
-p.classList.toggle('on',p.dataset.page===ok);
-});
-
-links.forEach(a=>{
-a.classList.toggle('on',a.getAttribute('href')==='#'+ok);
-});
+pages.forEach(p=>p.classList.toggle('on',p.dataset.page===ok));
+links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+ok));
 
 window.scrollTo(0,0);
 }
@@ -1262,63 +776,8 @@ window.addEventListener('hashchange',show);
 show();
 
 
-// ==========================================================
-// DATA TEAM DAN LOGO
-// GANTI URL LOGO DI BAWAH INI DENGAN LINK GAMBAR TEAM
-// Contoh: https://domain.com/logo-t1.png
-// ==========================================================
-
-const teamData=[
-{nama:'Juara Harapan Orang Tua',logo:''},
-{nama:'MALAGA',logo:''},
-{nama:'ROYAL DOMINION',logo:''},
-{nama:'GENG KAPAK',logo:''},
-{nama:'THORNREIGN',logo:''},
-{nama:'Stop the Wedding',logo:''},
-{nama:'T7',logo:''},
-{nama:'T8',logo:''}
-];
-
-const teams=teamData.map(team=>team.nama);
-
-
-// ==========================================================
-// TAMPILKAN KARTU TEAM
-// ==========================================================
-
-(function(){
-const container=document.getElementById('team-grid');
-if(!container)return;
-
-container.innerHTML=teamData.map((team,index)=>`
-<div class="team-card">
-
-<span class="team-number">TEAM 0${index+1}</span>
-
-<div class="team-logo">
-
-${team.logo
-? `<img src="${team.logo}" alt="Logo ${team.nama}" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">`
-: ''}
-
-<div class="team-fallback" ${team.logo?'style="display:none"':''}>
-${team.nama}
-</div>
-
-</div>
-
-<div class="team-name">${team.nama}</div>
-<div class="team-status">OFFICIAL TEAM</div>
-
-</div>
-`).join('');
-
-})();
-
-
-// ==========================================================
-// DAFTAR TIM DI BERANDA
-// ==========================================================
+// DATA PESERTA (8 TIM, TANPA GRUP)
+const teams=['T1','T2','T3','T4','T5','T6','T7','T8'];
 
 document.getElementById('teams').innerHTML=teams.map(t=>`
 <li>
@@ -1330,12 +789,11 @@ document.getElementById('teams').innerHTML=teams.map(t=>`
 `).join('');
 
 
-// ==========================================================
 // JADWAL ROUND ROBIN 8 TIM
-// ==========================================================
-
+// Setiap tim bertemu semua 7 lawan tepat satu kali.
+// 7 hari, setiap hari 4 pertandingan, semua tim bermain setiap hari (tanpa bye).
 const fixtures=[
-[['Juara Harapan Orang Tua','T8'],['T2','T7'],['T3','T6'],['T4','T5']],
+[['T1','T8'],['T2','T7'],['T3','T6'],['T4','T5']],
 [['T1','T7'],['T8','T6'],['T2','T5'],['T3','T4']],
 [['T1','T6'],['T7','T5'],['T8','T4'],['T2','T3']],
 [['T1','T5'],['T6','T4'],['T7','T3'],['T8','T2']],
@@ -1348,24 +806,20 @@ const schedule=document.getElementById('schedule-days');
 
 schedule.innerHTML=fixtures.map((day,index)=>`
 <section>
-
 <div class="dayhead">
 <h3>Hari ${index+1}</h3>
 <span class="tag">4 MATCH</span>
 </div>
 
 <div class="grid2">
-
 ${day.map((match,i)=>`
 <div class="panel pad">
-
 <div class="meta">
 <span>M${index*4+i+1} · LIGA · BO3</span>
 <span>WASIT ${i+1}</span>
 </div>
 
 <div class="vs">
-
 <div class="badge">
 <span class="hex">${match[0]}</span>
 <span class="bname">Slot ${match[0]}</span>
@@ -1377,52 +831,40 @@ ${day.map((match,i)=>`
 <span class="hex">${match[1]}</span>
 <span class="bname">Slot ${match[1]}</span>
 </div>
-
 </div>
 </div>
 `).join('')}
-
 </div>
+
 </section>
 `).join('');
 
 
-// ==========================================================
-// KLASEMEN
-// ==========================================================
-
+// KLASEMEN (SATU TABEL, TOP 4 LOLOS PLAYOFF)
 document.getElementById('standings').innerHTML=teams.map((t,i)=>`
 <tr class="${i<4?'q':''}">
-
 <td class="rank ${i<4?'gold':'muted'}">${i+1}</td>
-
 <td>
 <div class="badge">
 <span class="hex">${t}</span>
 <span class="bname">Slot ${t}</span>
 </div>
 </td>
-
 <td class="muted cellnum">0</td>
 <td class="muted cellnum">0</td>
 <td class="muted cellnum">0</td>
 <td class="muted cellnum">0</td>
 <td class="muted cellnum">0</td>
-
 </tr>
 `).join('');
 
 
-// ==========================================================
 // ANIMASI SALJU NATAL
-// ==========================================================
-
 (function(){
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 
 const c=document.getElementById('snow');
 const x=c.getContext('2d');
-
 let W,H,f=[];
 
 function rs(){
@@ -1468,11 +910,271 @@ x.fill();
 
 requestAnimationFrame(loop);
 })();
-
 })();
+</script>
 
+
+<!-- KONEKSI WEBSITE KE DATABASE ADMIN PANEL -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(async function () {
+  const SUPABASE_URL = 'https://iedkwouoeamgkhdxwbaw.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImllZGt3b3VvZWFtZ2toZHh3YmF3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxNDkxNTUsImV4cCI6MjExMTcyNTE1NX0.6QH7Qrk9IJMEEZe7RRzBnR5zpTZ8Yl7k2mk9Td_MYjU';
+  const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  const $ = id => document.getElementById(id);
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => (
+    {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]
+  ));
+  const teksDefault = {
+    nama:'TURNAMEN MOBILE LEGEND SL S3',
+    subnama:'🎄 EDISI NATAL · SEASON 3',
+    logo:'SL',
+    tag1:'🎅 EDISI NATAL',
+    tag2:'SEASON 3',
+    judul1:'Mobile Legend',
+    judul2:'SL S3',
+    deskripsi:'8 tim, satu klasemen, satu juara.',
+    jadwal_sub:'Jadwal pertandingan turnamen.',
+    klasemen_sub:'Menang 3 poin. Kalah 0 poin. Empat tim teratas lolos ke playoff.',
+    catatan:'M = Main, W = Menang, L = Kalah, +/- = Selisih game, PTS = Poin.',
+    playoff_sub:'4 tim terbaik klasemen liga. Kalah sekali turun ke lower bracket, kalah dua kali gugur.',
+    peraturan_sub:'Seluruh tim dan pemain wajib memahami serta mematuhi peraturan turnamen.',
+    prize_sub:'Nominal hadiah akan diumumkan oleh panitia.',
+    footer:'TURNAMEN MOBILE LEGEND SL S3'
+  };
+
+  function setText(selector, value) {
+    const el = document.querySelector(selector);
+    if (el && value != null && value !== '') el.textContent = value;
+  }
+  function teamName(code, teams) {
+    const t = teams.find(x => x.kode === code);
+    return t ? t.nama : (code || '—');
+  }
+  function badge(code, teams) {
+    const name = teamName(code, teams);
+    return `<div class="badge"><span class="hex">${esc(code || '—')}</span><span class="bname">${esc(name)}</span></div>`;
+  }
+  function setImageOrText(el, url, fallback) {
+    if (!el) return;
+    if (url) {
+      el.innerHTML = `<img src="${esc(url)}" alt="Logo turnamen" style="width:100%;height:100%;object-fit:contain">`;
+    } else el.textContent = fallback || 'SL';
+  }
+
+  try {
+    const tables = ['pengaturan','tim','pertandingan','klasemen','peraturan','hadiah','sponsor'];
+    const results = await Promise.all(tables.map(async table => {
+      const order = {
+        pengaturan:['id'], tim:['urutan'], pertandingan:['urutan'],
+        klasemen:['urutan'], peraturan:['nomor'], hadiah:['urutan'], sponsor:['urutan']
+      }[table];
+      const {data,error} = await db.from(table).select('*').order(order[0]);
+      if (error) throw error;
+      return [table,data || []];
+    }));
+    const D = Object.fromEntries(results);
+    const setting = D.pengaturan[0] || {};
+    const teks = {...teksDefault,...(setting.teks || {})};
+    const teams = D.tim || [];
+    const matches = D.pertandingan || [];
+
+    // Header, identitas turnamen, banner, dan teks halaman
+    setText('.bname2', teks.nama);
+    const small = document.querySelector('.bname2 small');
+    if (small) small.textContent = teks.subnama || '';
+    const logoEl = document.querySelector('.brand .logo');
+    if (setting.logo_url) setImageOrText(logoEl, setting.logo_url, teks.logo);
+    else if (logoEl) logoEl.textContent = teks.logo || 'SL';
+
+    setText('.hero .tag', teks.tag1);
+    const heroTitle = document.querySelector('.hero h2');
+    if (heroTitle) heroTitle.innerHTML = `${esc(teks.judul1)}<br><span class="gold">${esc(teks.judul2)}</span>`;
+    setText('.hero .lead', teks.deskripsi);
+    const hero = $('hero');
+    if (hero && setting.banner_url) {
+      const img = new Image();
+      img.onload = () => {
+        hero.style.setProperty('--gambar', `url("${img.src}")`);
+        hero.classList.add('latar');
+      };
+      img.src = setting.banner_url;
+    }
+    const subtitles = {
+      jadwal:teks.jadwal_sub, klasemen:teks.klasemen_sub,
+      playoff:teks.playoff_sub, peraturan:teks.peraturan_sub,
+      prizepool:teks.prize_sub
+    };
+    Object.entries(subtitles).forEach(([page,value]) => {
+      const el = document.querySelector(`[data-page="${page}"] .pagehead .sub`);
+      if (el && value) el.textContent = value;
+    });
+    const note = document.querySelector('[data-page="klasemen"] .note');
+    if (note && teks.catatan) note.textContent = teks.catatan;
+    const footer = document.querySelector('footer');
+    if (footer) footer.textContent = teks.footer || '';
+
+    // Pengumuman (ditampilkan hanya bila ada isi)
+    if (setting.pengumuman) {
+      let announcement = document.getElementById('admin-announcement');
+      if (!announcement) {
+        announcement = document.createElement('div');
+        announcement.id = 'admin-announcement';
+        announcement.className = 'panel note';
+        const main = document.querySelector('main');
+        main.insertBefore(announcement, main.firstChild);
+      }
+      announcement.textContent = setting.pengumuman;
+    }
+
+    // Statistik dan daftar tim
+    const statNums = document.querySelectorAll('.stats .statnum');
+    if (statNums[0]) statNums[0].textContent = teams.length;
+    if (statNums[1]) statNums[1].textContent = matches.filter(m => m.babak === 'liga').length;
+    if (statNums[2]) statNums[2].textContent = new Set(matches.filter(m => m.babak === 'liga').map(m => m.hari)).size;
+    if ($('teams')) $('teams').innerHTML = teams.map(t => `
+      <li><div class="badge">
+        <span class="hex">${t.logo_url ? `<img src="${esc(t.logo_url)}" alt="" style="width:100%;height:100%;object-fit:contain">` : esc(t.kode)}</span>
+        <span class="bname">${esc(t.nama)}</span>
+      </div></li>`).join('');
+    if ($('team-grid')) $('team-grid').innerHTML = teams.map((t,i) => `
+      <article class="team-card">
+        <span class="team-number">TEAM ${String(i+1).padStart(2,'0')}</span>
+        <div class="team-logo">
+          ${t.logo_url ? `<img src="${esc(t.logo_url)}" alt="Logo ${esc(t.nama)}" onerror="this.remove();this.nextElementSibling.style.display='grid'">` : ''}
+          <span class="team-fallback" ${t.logo_url ? 'style="display:none"' : ''}>${esc(t.kode)}</span>
+        </div>
+        <div class="team-name">${esc(t.nama)}</div>
+        <span class="team-status">OFFICIAL TEAM</span>
+      </article>`).join('');
+    const slotLabel = document.querySelector('[data-page="beranda"] .sechead span');
+    if (slotLabel) slotLabel.textContent = `${teams.length} Tim Peserta`;
+
+    // Jadwal liga dari tabel pertandingan
+    const league = matches.filter(m => m.babak === 'liga')
+      .sort((a,b) => (a.hari-b.hari) || (a.urutan-b.urutan));
+    const grouped = new Map();
+    league.forEach(m => {
+      const day = m.hari || 1;
+      if (!grouped.has(day)) grouped.set(day,[]);
+      grouped.get(day).push(m);
+    });
+    if ($('schedule-days')) $('schedule-days').innerHTML = [...grouped.entries()].map(([day,items]) => `
+      <section><div class="dayhead"><h3>Hari ${day}</h3><span class="tag">${items.length} MATCH</span></div>
+      <div class="grid2">${items.map(m => `
+        <div class="panel pad"><div class="meta">
+          <span>${esc(m.kode)} · LIGA · BO${esc(m.best_of || 3)}</span>
+          <span>${m.waktu_main ? new Date(m.waktu_main).toLocaleString('id-ID') : 'Jadwal menyusul'}</span>
+        </div>
+        <div class="vs">${badge(m.tim_a,teams)}<span class="vtxt">${m.status === 'selesai' ? `${m.skor_a} - ${m.skor_b}` : 'VS'}</span>${badge(m.tim_b,teams)}</div>
+        ${m.status === 'live' ? '<div class="tag gold" style="margin-top:10px">LIVE</div>' : ''}
+        ${m.mvp ? `<p class="note">MVP: ${esc(m.mvp)}</p>` : ''}
+        ${m.link_live ? `<a class="btn ghost" href="${esc(m.link_live)}" target="_blank" rel="noopener">Tonton Live</a>` : ''}
+        </div>`).join('')}</div></section>`).join('');
+
+    // Klasemen berdasarkan nilai yang dikelola admin
+    const standings = [...(D.klasemen || [])].sort((a,b) =>
+      (b.poin-a.poin) || (b.selisih-a.selisih) || (a.urutan-b.urutan));
+    if ($('standings')) $('standings').innerHTML = standings.map((k,i) => `
+      <tr class="${i<4?'q':''}">
+        <td class="rank ${i<4?'gold':'muted'}">${i+1}</td>
+        <td>${badge(k.tim_kode,teams)}</td>
+        <td class="muted cellnum">${k.main ?? 0}</td>
+        <td class="muted cellnum">${k.menang ?? 0}</td>
+        <td class="muted cellnum">${k.kalah ?? 0}</td>
+        <td class="muted cellnum">${k.selisih ?? 0}</td>
+        <td class="muted cellnum">${k.poin ?? 0}</td>
+      </tr>`).join('');
+
+    // Playoff U1, U2, UF, L1, LF, GF dari database
+    const playoff = Object.fromEntries(matches.filter(m => m.babak === 'playoff').map(m => [m.kode,m]));
+    const bracketMap = {
+      U1:[0,0], U2:[1,0], UF:[2,0], L1:[3,0], LF:[4,0], GF:[5,0]
+    };
+    const labels = {
+      U1:['Upper Bracket · U1','Tim A','Tim B'],
+      U2:['Upper Bracket · U2','Tim A','Tim B'],
+      UF:['Upper Final · UF','Tim A','Tim B'],
+      L1:['Lower Bracket · L1','Tim A','Tim B'],
+      LF:['Lower Final · LF','Tim A','Tim B'],
+      GF:['Grand Final · GF','Tim A','Tim B']
+    };
+    const bracketCards = document.querySelectorAll('[data-page="playoff"] .panel.minw');
+    ['U1','U2','UF','L1','LF','GF'].forEach((code,i) => {
+      const m = playoff[code], card = bracketCards[i];
+      if (!card || !m) return;
+      const head = card.querySelector('.pfhead');
+      if (head) head.innerHTML = `<span>${esc(code)} · BO${esc(m.best_of || 3)}</span><span class="gold">${esc(m.mode_ban || '')}</span>`;
+      const rows = card.querySelectorAll('.pf');
+      if (rows[0]) rows[0].innerHTML = `<span>${badge(m.tim_a,teams)}</span><span class="dash">${m.status==='selesai'?`${m.skor_a}`:''}</span>`;
+      if (rows[1]) rows[1].innerHTML = `<span>${badge(m.tim_b,teams)}</span><span class="dash">${m.status==='selesai'?`${m.skor_b}`:''}</span>`;
+    });
+
+    // Peraturan dari database
+    const ruleList = document.querySelector('[data-page="peraturan"] .rules');
+    if (ruleList) ruleList.innerHTML = (D.peraturan || []).map(r => `
+      <li><span class="rn">${String(r.nomor).padStart(2,'0')}</span><span class="muted">${esc(r.isi)}</span></li>`).join('');
+
+    // Hadiah dan MVP dari tabel hadiah
+    const prizes = D.hadiah || [];
+    const prizeGrid = document.querySelector('[data-page="prizepool"] .grid3');
+    if (prizeGrid && prizes.length) prizeGrid.innerHTML = prizes.slice(0,3).map((h,i) => `
+      <div class="panel center p8 ${i===0?'top':''}">
+        <div class="hex big">${i+1}</div><h3 class="up">${esc(h.judul)}</h3>
+        <div class="amt">${esc(h.nominal)}</div>
+        ${h.penerima ? `<p class="muted">${esc(h.penerima)}</p>` : ''}
+        ${h.gambar_url ? `<img src="${esc(h.gambar_url)}" alt="" style="max-width:100%;max-height:90px;object-fit:contain;margin-top:10px">` : ''}
+      </div>`).join('');
+    const extraPrizes = prizes.slice(3);
+    const prizeExtras = document.querySelector('[data-page="prizepool"] .grid2');
+    if (prizeExtras) {
+      if (extraPrizes.length) prizeExtras.innerHTML = extraPrizes.map(h => `
+        <div class="panel between p6"><span class="up">${esc(h.judul)}</span><span class="amt2">${esc(h.nominal)}</span></div>`).join('');
+      else prizeExtras.remove();
+    }
+
+    // Sponsor aktif dari database
+    const activeSponsors = (D.sponsor || []).filter(s => s.aktif);
+    const track = $('sponsor-track');
+    const sponsorBox = $('sponsor');
+    if (track && sponsorBox) {
+      if (!activeSponsors.length) sponsorBox.hidden = true;
+      else {
+        sponsorBox.hidden = false;
+        const items = activeSponsors.map(s => `
+          <div class="spitem">
+            <span class="splogo">${s.logo_url ? `<img src="${esc(s.logo_url)}" alt="Logo ${esc(s.nama)}">` : esc(s.nama.slice(0,3).toUpperCase())}</span>
+            <span class="spname">${esc(s.nama)}</span>
+          </div>`).join('');
+        track.innerHTML = `<div class="spgroup">${items}</div><div class="spgroup" aria-hidden="true">${items}</div>`;
+      }
+    }
+
+    console.info('Website berhasil memuat data dari Admin Panel / Supabase.');
+
+    // Perbarui website otomatis ketika data turnamen berubah dari Admin Panel.
+    // Fallback refresh berkala tetap bekerja jika Realtime belum diaktifkan di Supabase.
+    if (!window.__slS3RealtimeStarted) {
+      window.__slS3RealtimeStarted = true;
+      db.channel('sl-s3-public-updates')
+        .on('postgres_changes', {event:'*', schema:'public'}, () => location.reload())
+        .subscribe();
+      window.setInterval(() => location.reload(), 60000);
+    }
+  } catch (error) {
+    console.error('Gagal memuat data Admin Panel:', error);
+    const main = document.querySelector('main');
+    if (main) {
+      const warning = document.createElement('div');
+      warning.className = 'panel note';
+      warning.style.borderColor = '#c0362c';
+      warning.textContent = 'Data website belum dapat dimuat dari database. Periksa koneksi internet dan izin SELECT (RLS) Supabase.';
+      main.prepend(warning);
+    }
+  }
+})();
 </script>
 
 </body>
 </html>
-```
